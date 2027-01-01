@@ -1,0 +1,13 @@
+data/
+fraud_fl_paper/data/
+*.pt
+*.pkl
+*.onnx
+*.docx
+*.pdf
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
